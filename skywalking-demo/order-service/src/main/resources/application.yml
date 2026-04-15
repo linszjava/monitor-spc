@@ -1,0 +1,14 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: order-service
+    
+# 指定被调用的 User Service 地址
+user-service:
+  url: http://localhost:8082
+
+## k8s
+metadata:
+  annotations:
+    swck-java-agent-injected: "true" # 告诉系统：我要装探针！
